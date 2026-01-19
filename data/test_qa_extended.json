@@ -1,0 +1,26 @@
+[
+  {
+    "question": "What is 7 times 8?",
+    "answer": "7 times 8 equals 56."
+  },
+  {
+    "question": "How many days are in a year?",
+    "answer": "There are 365 days in a regular year."
+  },
+  {
+    "question": "How many hours are in a day?",
+    "answer": "There are 24 hours in a day."
+  },
+  {
+    "question": "What is the boiling point of water?",
+    "answer": "The boiling point of water is 100 degrees Celsius at sea level."
+  },
+  {
+    "question": "Who invented the telephone?",
+    "answer": "Alexander Graham Bell invented the telephone."
+  },
+  {
+    "question": "What is pi?",
+    "answer": "Pi is approximately 3.14159, the ratio of a circle's circumference to its diameter."
+  }
+]
