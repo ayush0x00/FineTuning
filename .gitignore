@@ -1,1 +1,60 @@
-checkpoints/*
+# Python
+__pycache__/
+**/__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg
+*.egg-info/
+dist/
+build/
+*.whl
+
+# Jupyter Notebook
+.ipynb_checkpoints
+**/.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# Virtual Environment
+venv/
+env/
+ENV/
+.venv
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Model checkpoints (large files)
+checkpoints/
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Data (if large)
+# Uncomment if needed:
+# data/*.json
+# data/*.txt
+
+# Logs
+logs/
+*.log
+
+# Training outputs
+runs/
+wandb/
+mlruns/
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+tmp/
+temp/
+*.tmp
